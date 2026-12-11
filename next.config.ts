@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
+  experimental: {
+    agentUpgrade: "security",
+  },
   images: {
     // Photos in /public are already resized + compressed to WebP, so they are served straight from the CDN.
     // This avoids Vercel's on-demand image optimiser (slow first load, monthly quota on the free plan).
